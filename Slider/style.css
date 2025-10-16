@@ -1,0 +1,193 @@
+@font-face {
+    font-family: 'Yeseva One';
+    src: url('./Fonts/YesevaOne-Regular.woff2') format('woff2');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Nunito Sans';
+    src: url('./Fonts/NunitoSans-Regular.woff2') format('woff2');
+    font-weight: normal;
+    font-style: normal;
+}
+
+  
+*{
+    box-sizing: border-box;
+}
+
+body{
+    margin: 0;
+    padding: 107px 134px 124px 134px;
+    overflow: hidden;
+    height: 100vh;
+    background-color: #131313;
+}
+
+.container{
+    width: 1171px;
+    height: 552px;
+    margin: 0 auto;
+    display: flex;
+    gap: 50px;
+    position: relative;
+}
+
+.main-description__title, .detail__label, .city-btn{
+    text-transform: uppercase;
+    font-family: 'Yeseva One';
+    color: #E3B873;
+}
+.title-container {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px; 
+}
+.line{
+    margin-top: 52px;
+    display: inline-flex;
+}
+  
+
+.main-description__title{
+    font-size: 27px;
+    line-height: 139%;
+    letter-spacing: -1.89px;
+    margin: 0;
+    margin-bottom: 34px;
+}
+
+.main-description__text{
+    font-size: 14px;
+    line-height: 191%;
+    color: #FFFFFF;
+    margin: 0;
+    margin-bottom: 42px;
+}
+
+.detail__value, .main-description__text{
+    font-family: 'Nunito Sans';
+}
+
+.detail__value{
+    color: white;
+    font-size: 13px;
+    line-height: 164%;
+    display: block;
+    margin-top: 9px;
+}
+
+.left-side{
+    width: 442px;
+    height: 100%;
+}
+
+.mainDescription{
+    margin-top: 69.36px;
+}
+
+.down-container{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    gap: 34px;
+}
+
+.slider-controls{
+    position: absolute;
+    display: flex;
+    left: 0;
+    bottom: 0;
+}
+
+.slider-arrow{
+    background-color: #131313;
+    border: none;
+    outline: none;
+    margin: 0;
+    padding: 0;
+}
+
+.slider-arrow.left{
+    margin-right: 30px;
+    cursor: pointer;
+}
+.slider-dots{
+    display: flex;
+    margin: 0;
+    gap: 18px;
+}
+
+.dot{
+    cursor: pointer;
+}
+
+.slider-arrow.right{
+    margin-left: 30px;
+    cursor: pointer;
+}
+
+
+
+
+
+
+.right-side{
+    width: 679px;
+    height: 100%;
+}
+
+
+.project-selector ul{
+    display: flex;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    gap: 61px;
+    margin-bottom: 53px;
+}
+
+.main-image-window{
+    width: 679px;
+    height: 482px;
+    overflow: hidden;
+}
+
+.city-btn{
+    display: inline-block;
+    width: fit-content;
+    background-color: #131313;
+    border: none;
+    outline: none;
+    color: #FFFFFF4D;
+    cursor: pointer;
+    transition: color 0.3s ease;
+    position: relative;
+    padding: 0;
+    padding-bottom: 10px;
+    
+    &.active{
+        color: #E3B873;
+    }
+
+    &:hover{
+        color: #E3B873;
+    }
+
+    &::after{
+        content: '';
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        width: 0;
+        height: 2px;
+        background-color: #E3B873;
+        transition: width 0.3s ease;
+        transform: translateY(7px);
+    }
+    &.active::after{
+        width: 100%;
+    }
+}
+
