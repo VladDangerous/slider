@@ -29,9 +29,10 @@ const slidersMenu = [
 
   let selectedId = slidersMenu.find(item => item.isActive)?.id || slidersMenu[0].id;
  
-  const integrateData = (sliderData) =>{
+  const integrateData = (sliderData) => {
     const imageWindow = document.querySelector('.main-image-window');
     imageWindow.innerHTML = `<img src="${sliderData.image}" alt="Project image" style="width:100%; height:100%; object-fit: cover;">`;
+
 
     document.querySelectorAll('.detail').forEach(block =>{
         const field = block.dataset.field;
